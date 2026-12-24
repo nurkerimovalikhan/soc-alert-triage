@@ -1,0 +1,8 @@
+[
+  {"timestamp":"2026-12-01T10:00:00Z","source_ip":"192.0.2.10","username":"demo.user","event_type":"login_failure"},
+  {"timestamp":"2026-12-01T10:01:00Z","source_ip":"192.0.2.10","username":"demo.user","event_type":"login_failure"},
+  {"timestamp":"2026-12-01T10:02:00Z","source_ip":"192.0.2.10","username":"demo.user","event_type":"login_failure"},
+  {"timestamp":"2026-12-01T10:03:00Z","source_ip":"192.0.2.10","username":"demo.user","event_type":"login_failure"},
+  {"timestamp":"2026-12-01T10:04:00Z","source_ip":"192.0.2.10","username":"demo.user","event_type":"login_failure"},
+  {"timestamp":"2026-12-01T10:05:00Z","source_ip":"192.0.2.10","username":"demo.user","event_type":"login_success"}
+]
